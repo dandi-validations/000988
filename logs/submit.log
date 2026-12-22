@@ -1,0 +1,606 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1.sif to /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-22T14:38:13+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-22T14:38:13+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 000988 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000988 --output ./derivatives bash './code/run.sh' '.' '000988' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000988/draft/dandiset.yaml?versionId=z3Orp_sqyIC3VwU26GjGqh4iA2UG_pls'"...
+2026-12-22T14:38:13+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000988 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-122735voltron1608-cell2-vsteps-OD0/sub-122735voltron1608-cell2-vsteps-OD0_ses-20230309T122735_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-130526voltron1608-cell4-vsteps-OD0/sub-130526voltron1608-cell4-vsteps-OD0_ses-20230309T130526_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-120739voltron1608-cell1-vsteps-OD0/sub-120739voltron1608-cell1-vsteps-OD0_ses-20230309T120739_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-123302voltron1608-cell2-vsteps-OD0-closer-Is/sub-123302voltron1608-cell2-vsteps-OD0-closer-Is_ses-20230309T123302_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-130644voltron1608-cell4-vsteps-OD0-differentI/sub-130644voltron1608-cell4-vsteps-OD0-differentI_ses-20230309T130644_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-151806voltron2549-cell1-vsteps-OD1-04/sub-151806voltron2549-cell1-vsteps-OD1-04_ses-20230309T151806_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-152255voltron2549-cell1-vsteps-OD0-08/sub-152255voltron2549-cell1-vsteps-OD0-08_ses-20230309T152255_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-172841plate2-cell2-vsteps-OD0/sub-172841plate2-cell2-vsteps-OD0_ses-20230307T172841_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-160157voltron2549-cell3-vsteps-OD0-54/sub-160157voltron2549-cell3-vsteps-OD0-54_ses-20230309T160157_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-152013voltron2549-cell1-vsteps-OD1-04-brighterdim/sub-152013voltron2549-cell1-vsteps-OD1-04-brighterdim_ses-20230309T152013_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-180144plate2-cell3-vsteps-OD0/sub-180144plate2-cell3-vsteps-OD0_ses-20230307T180144_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-181942plate2-cell4-vsteps-OD0/sub-181942plate2-cell4-vsteps-OD0_ses-20230307T181942_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-104648voltron2-608-cell2-findinversion-OD0-5/sub-104648voltron2-608-cell2-findinversion-OD0-5_ses-20230330T104648_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-104306voltron2-608-cell2-vsteps-OD1/sub-104306voltron2-608-cell2-vsteps-OD1_ses-20230330T104306_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-104505voltron2-608-cell2-vsteps-OD0-5/sub-104505voltron2-608-cell2-vsteps-OD0-5_ses-20230330T104505_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-105017voltron2-608-cell2-vsteps-OD0/sub-105017voltron2-608-cell2-vsteps-OD0_ses-20230330T105017_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-104828cell1-jf549-1040nm-Vsteps/sub-104828cell1-jf549-1040nm-Vsteps_ses-20230329T104828_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-105110cell1-jf549-1040nm-Vsteps-hp1p/sub-105110cell1-jf549-1040nm-Vsteps-hp1p_ses-20230329T105110_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-105430cell1-jf549-1040nm-Vsteady/sub-105430cell1-jf549-1040nm-Vsteady_ses-20230329T105430_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-105552cell1-jf549-1040nm-findinv/sub-105552cell1-jf549-1040nm-findinv_ses-20230329T105552_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-111448cell2-jf549-1040nm-Vsteps/sub-111448cell2-jf549-1040nm-Vsteps_ses-20230329T111448_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-111953cell1-1135nm/sub-111953cell1-1135nm_ses-20230328T111953_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-113740cell3-jf549-1040nm-findinv/sub-113740cell3-jf549-1040nm-findinv_ses-20230329T113740_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-113047cell1-1135nm-onmembrane/sub-113047cell1-1135nm-onmembrane_ses-20230328T113047_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-113421cell3-jf549-1040nm-Vsteps/sub-113421cell3-jf549-1040nm-Vsteps_ses-20230329T113421_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-111641cell2-jf549-1040nm-Vsteps-hp2p/sub-111641cell2-jf549-1040nm-Vsteps-hp2p_ses-20230329T111641_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-113823cell3-jf549-1040nm-findinv1poff/sub-113823cell3-jf549-1040nm-findinv1poff_ses-20230329T113823_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-114710cell2-1135nm-findinversion/sub-114710cell2-1135nm-findinversion_ses-20230328T114710_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-114847cell2-1135nm-findinversion/sub-114847cell2-1135nm-findinversion_ses-20230328T114847_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-114435cell2-1135nm/sub-114435cell2-1135nm_ses-20230328T114435_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-115153cell4-jf549-1040nm-Vsteady/sub-115153cell4-jf549-1040nm-Vsteady_ses-20230329T115153_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-114953cell2-1135nm-Vsteady/sub-114953cell2-1135nm-Vsteady_ses-20230328T114953_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-114955cell4-jf549-1040nm-Vsteps/sub-114955cell4-jf549-1040nm-Vsteps_ses-20230329T114955_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-115157cell2-1135nm-Vsteady-reallaststeps/sub-115157cell2-1135nm-Vsteady-reallaststeps_ses-20230328T115157_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-115244cell4-jf549-1040nm-findinv/sub-115244cell4-jf549-1040nm-findinv_ses-20230329T115244_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-115418cell2-1135nm-find-inversion-brighter/sub-115418cell2-1135nm-find-inversion-brighter_ses-20230328T115418_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-115851voltron1608-cell1-sensitivity-vs-I-OD1/sub-115851voltron1608-cell1-sensitivity-vs-I-OD1_ses-20230309T115851_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-120056voltron1608-cell1-sensitivity-vs-I-OD0-5/sub-120056voltron1608-cell1-sensitivity-vs-I-OD0-5_ses-20230309T120056_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-115248cell2-1135nm-Steps/sub-115248cell2-1135nm-Steps_ses-20230328T115248_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-120553voltron1608-cell1-sensitivity-vs-I-OD0-readjust-wholcell-sealtestoff/sub-120553voltron1608-cell1-sensitivity-vs-I-OD0-readjust-wholcell-sealtestoff_ses-20230309T120553_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-120310voltron1608-cell1-find-inversion2-OD0-5/sub-120310voltron1608-cell1-find-inversion2-OD0-5_ses-20230309T120310_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-120403cell5-jf549-1040nm-Vsteps/sub-120403cell5-jf549-1040nm-Vsteps_ses-20230329T120403_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-120624cell5-jf549-1040nm-Vsteps/sub-120624cell5-jf549-1040nm-Vsteps_ses-20230329T120624_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-120905cell5-jf549-1040nm-Vsteps/sub-120905cell5-jf549-1040nm-Vsteps_ses-20230329T120905_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-120802session2-voltron2-JF585-cell2-vsteps/sub-120802session2-voltron2-JF585-cell2-vsteps_ses-20230316T120802_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-121106session2-voltron2-JF585-cell2-vsteps-matchingcounts/sub-121106session2-voltron2-JF585-cell2-vsteps-matchingcounts_ses-20230316T121106_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-121122cell3-1135nm-correctroi/sub-121122cell3-1135nm-correctroi_ses-20230328T121122_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-121639cell3-1135nm-find-inversion/sub-121639cell3-1135nm-find-inversion_ses-20230328T121639_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-121514session2-voltron2-JF585-cell2-vsteps-matchingcounts/sub-121514session2-voltron2-JF585-cell2-vsteps-matchingcounts_ses-20230316T121514_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-122059voltron1608-cell2-sensitivity-OD1/sub-122059voltron1608-cell2-sensitivity-OD1_ses-20230309T122059_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-121828cell3-1135nm-find-inversion/sub-121828cell3-1135nm-find-inversion_ses-20230328T121828_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-121348cell3-1135nm-vsteady/sub-121348cell3-1135nm-vsteady_ses-20230328T121348_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-122453voltron1608-cell2-find-inversion-OD0-5/sub-122453voltron1608-cell2-find-inversion-OD0-5_ses-20230309T122453_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-122122session2-voltron2-JF585-cell2-vsteps-withblue/sub-122122session2-voltron2-JF585-cell2-vsteps-withblue_ses-20230316T122122_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-122552voltron1608-cell2-sensitivity-OD0-5/sub-122552voltron1608-cell2-sensitivity-OD0-5_ses-20230309T122552_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-122326voltron1608-cell2-find-inversion-OD1-5/sub-122326voltron1608-cell2-find-inversion-OD1-5_ses-20230309T122326_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-122217voltron1608-cell2-sensitivity-OD1-5/sub-122217voltron1608-cell2-sensitivity-OD1-5_ses-20230309T122217_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-122642voltron1608-cell2-sensitivity-OD0/sub-122642voltron1608-cell2-sensitivity-OD0_ses-20230309T122642_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-122718session2-voltron2-JF585-cell2-vsteps-withblue-2P-1120/sub-122718session2-voltron2-JF585-cell2-vsteps-withblue-2P-1120_ses-20230316T122718_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-123614cell1vsteady1-488on(forgot-to-turn-on-laser-Just-594)/sub-123614cell1vsteady1-488on(forgot-to-turn-on-laser-Just-594)_ses-20230117T123614_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-122929cell1vsteady1-594-full/sub-122929cell1vsteady1-594-full_ses-20230117T122929_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-122847session2-voltron2-JF585-cell2-vsteps-withblue-2P-1150/sub-122847session2-voltron2-JF585-cell2-vsteps-withblue-2P-1150_ses-20230316T122847_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-123632cell1trial1-vsteady/sub-123632cell1trial1-vsteady_ses-20230116T123632_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-123015session2-voltron2-JF585-cell2-vsteps-withblue-2P-1135/sub-123015session2-voltron2-JF585-cell2-vsteps-withblue-2P-1135_ses-20230316T123015_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-123649cell4-1135nm/sub-123649cell4-1135nm_ses-20230328T123649_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-123755cell1vsteady1-488on-really-low2p/sub-123755cell1vsteady1-488on-really-low2p_ses-20230117T123755_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-123848cell4-1135nm-vsteady/sub-123848cell4-1135nm-vsteady_ses-20230328T123848_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-123658cell1vsteady1-488on-really/sub-123658cell1vsteady1-488on-really_ses-20230117T123658_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-123951cell4-1135nm-findinversion/sub-123951cell4-1135nm-findinversion_ses-20230328T123951_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-124143cell1vsteady1-2Ponly/sub-124143cell1vsteady1-2Ponly_ses-20230117T124143_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-130107voltron1608-cell4-sensitivity-OD1/sub-130107voltron1608-cell4-sensitivity-OD1_ses-20230309T130107_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-124035cell1vsteady1-488on-really-high2p/sub-124035cell1vsteady1-488on-really-high2p_ses-20230117T124035_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-130211voltron1608-cell4-inversion-OD1/sub-130211voltron1608-cell4-inversion-OD1_ses-20230309T130211_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-125532cell1vsteady1-2P-LongEpochs/sub-125532cell1vsteady1-2P-LongEpochs_ses-20230117T125532_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-130253voltron1608-cell4-inversion-OD0-5/sub-130253voltron1608-cell4-inversion-OD0-5_ses-20230309T130253_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-130333voltron1608-cell4-sensitivity-OD0-5/sub-130333voltron1608-cell4-sensitivity-OD0-5_ses-20230309T130333_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-130435voltron1608-cell4-sensitivity-OD0/sub-130435voltron1608-cell4-sensitivity-OD0_ses-20230309T130435_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-130314cell1vsteady1-2P-LongEpochs-halfbluehalforange/sub-130314cell1vsteady1-2P-LongEpochs-halfbluehalforange_ses-20230117T130314_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-131936voltron1JF608cell1-Vsteps2P-fixedreally/sub-131936voltron1JF608cell1-Vsteps2P-fixedreally_ses-20230316T131936_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-130522cell1-vsteps-shutter-open/sub-130522cell1-vsteps-shutter-open_ses-20231219T130522_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-133933cell2-bothon/sub-133933cell2-bothon_ses-20230117T133933_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-132231voltron1JF608cell1-inversion2P/sub-132231voltron1JF608cell1-inversion2P_ses-20230316T132231_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-134546cell2-shorter-1P/sub-134546cell2-shorter-1P_ses-20230117T134546_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-135230cell2-50ms-1P/sub-135230cell2-50ms-1P_ses-20230117T135230_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-140103cell2-yellow-pulses/sub-140103cell2-yellow-pulses_ses-20231219T140103_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-135845cell2-vsteps/sub-135845cell2-vsteps_ses-20231219T135845_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-140026cell2-blueonly/sub-140026cell2-blueonly_ses-20230117T140026_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-140106voltron1JF608cell2-1P/sub-140106voltron1JF608cell2-1P_ses-20230316T140106_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-140253cell2-blueonly-no2p/sub-140253cell2-blueonly-no2p_ses-20230117T140253_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-141919voltron1-cell1-vsteps/sub-141919voltron1-cell1-vsteps_ses-20230328T141919_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-145317cell3-Vsteady-slowscan/sub-145317cell3-Vsteady-slowscan_ses-20230117T145317_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-143816cell3-vsteps/sub-143816cell3-vsteps_ses-20231219T143816_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-145002cell3-Vsteadysinglelap/sub-145002cell3-Vsteadysinglelap_ses-20230117T145002_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-142652cell3/sub-142652cell3_ses-20230316T142652_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-150453voltron2549-cell1-inversion-OD1-04/sub-150453voltron2549-cell1-inversion-OD1-04_ses-20230309T150453_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-150616voltron2549-cell1-sensitvity-OD1-04/sub-150616voltron2549-cell1-sensitvity-OD1-04_ses-20230309T150616_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-150812voltron2549-cell1-sensitvity-OD1-5/sub-150812voltron2549-cell1-sensitvity-OD1-5_ses-20230309T150812_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-150329voltron2549-cell1-inversion-OD0-54-correctdichroic/sub-150329voltron2549-cell1-inversion-OD0-54-correctdichroic_ses-20230309T150329_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-145809voltron1-JF608-cell4-vsteps-run2/sub-145809voltron1-JF608-cell4-vsteps-run2_ses-20230316T145809_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-150944voltron2549-cell1-sensitvity-OD2/sub-150944voltron2549-cell1-sensitvity-OD2_ses-20230309T150944_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-151226voltron2549-cell1-inversion-OD2/sub-151226voltron2549-cell1-inversion-OD2_ses-20230309T151226_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-151516voltron2549-cell1-inversion-OD1-54/sub-151516voltron2549-cell1-inversion-OD1-54_ses-20230309T151516_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-152717V1-549-cell1-sens-OD0-54/sub-152717V1-549-cell1-sens-OD0-54_ses-20230404T152717_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-153525pp-cell1-try3-2ms-daqtrigg/sub-153525pp-cell1-try3-2ms-daqtrigg_ses-20230906T153525_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-151331V1-cell2-vsteps/sub-151331V1-cell2-vsteps_ses-20231219T151331_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-152550V1-549-cell1-vsteps-OD0-54/sub-152550V1-549-cell1-vsteps-OD0-54_ses-20230404T152550_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-153851voltron2549-cell2-sensitivity-OD1-5/sub-153851voltron2549-cell2-sensitivity-OD1-5_ses-20230309T153851_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-153837pp-cell1-try3-2ms-daqtrigg-more2P/sub-153837pp-cell1-try3-2ms-daqtrigg-more2P_ses-20230906T153837_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-153530voltron2-s2cell1-1135nm/sub-153530voltron2-s2cell1-1135nm_ses-20230328T153530_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-154010voltron2549-cell2-sensitivity-OD1-04/sub-154010voltron2549-cell2-sensitivity-OD1-04_ses-20230309T154010_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-154107voltron2549-cell2-inversion-OD1-04/sub-154107voltron2549-cell2-inversion-OD1-04_ses-20230309T154107_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-154654pp-cell2-try1-ok/sub-154654pp-cell2-try1-ok_ses-20230906T154654_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-153924V1-cell3-vsteps/sub-153924V1-cell3-vsteps_ses-20231219T153924_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-155206pp-cell2-try1-ramp-2P-ok/sub-155206pp-cell2-try1-ramp-2P-ok_ses-20230906T155206_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-155430V1-549-cell2-sensitivity-OD1-5/sub-155430V1-549-cell2-sensitivity-OD1-5_ses-20230404T155430_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-155347V1-549-cell2-inversion-OD1-5/sub-155347V1-549-cell2-inversion-OD1-5_ses-20230404T155347_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-155521V1-549-cell2-sensitivity-OD1-04/sub-155521V1-549-cell2-sensitivity-OD1-04_ses-20230404T155521_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-155632voltron2549-cell3-sensitivity-OD1-5/sub-155632voltron2549-cell3-sensitivity-OD1-5_ses-20230309T155632_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-155611V1-549-cell2-inv-OD1-04/sub-155611V1-549-cell2-inv-OD1-04_ses-20230404T155611_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-155731voltron2549-cell3-sensitivity-OD1-04/sub-155731voltron2549-cell3-sensitivity-OD1-04_ses-20230309T155731_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-155831voltron2549-cell3-inversion-OD1-04/sub-155831voltron2549-cell3-inversion-OD1-04_ses-20230309T155831_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-155959voltron2549-cell3-inversion-OD1-04/sub-155959voltron2549-cell3-inversion-OD1-04_ses-20230309T155959_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-155843V1-549-cell2-vsteps-OD1-04/sub-155843V1-549-cell2-vsteps-OD1-04_ses-20230404T155843_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-160106voltron2549-cell3-sensitivity-OD0-54/sub-160106voltron2549-cell3-sensitivity-OD0-54_ses-20230309T160106_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-160154cell2vsteady/sub-160154cell2vsteady_ses-20230110T160154_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-160014V1-549-cell2-vsteps-OD0-54/sub-160014V1-549-cell2-vsteps-OD0-54_ses-20230404T160014_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-161137voltron2-s2cell2-findinv/sub-161137voltron2-s2cell2-findinv_ses-20230328T161137_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-160444V1-549-cell2-vsteps-OD0-54-try2/sub-160444V1-549-cell2-vsteps-OD0-54-try2_ses-20230404T160444_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-160839voltron2-s2cell2-1135nm/sub-160839voltron2-s2cell2-1135nm_ses-20230328T160839_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-161028voltron2-s2cell2-vsteady/sub-161028voltron2-s2cell2-vsteady_ses-20230328T161028_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-161253voltron2-s2cell2-findinv-hp/sub-161253voltron2-s2cell2-findinv-hp_ses-20230328T161253_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-161415cell2-v-steady-slower/sub-161415cell2-v-steady-slower_ses-20230110T161415_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-161728pp-cell4-try1-supergood/sub-161728pp-cell4-try1-supergood_ses-20230906T161728_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-161711cell2-v-steady-slower-correct/sub-161711cell2-v-steady-slower-correct_ses-20230110T161711_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-161851pp-cell4-try2-2P-brighter-ok/sub-161851pp-cell4-try2-2P-brighter-ok_ses-20230906T161851_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-161804voltron1-608-cell4-sensitivity/sub-161804voltron1-608-cell4-sensitivity_ses-20240110T161804_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-162510voltron2-s2cell3-vsteps/sub-162510voltron2-s2cell3-vsteps_ses-20230328T162510_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-162845voltron2-s2cell3-find-inversion/sub-162845voltron2-s2cell3-find-inversion_ses-20230328T162845_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-162645voltron2-s2cell3-vsteady/sub-162645voltron2-s2cell3-vsteady_ses-20230328T162645_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-163000voltron2-s2cell3-vsteps-bright/sub-163000voltron2-s2cell3-vsteps-bright_ses-20230328T163000_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-162328voltron1-608-cell4-vsteps/sub-162328voltron1-608-cell4-vsteps_ses-20240110T162328_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-165355pp-cell6-try1-donut-reduced1P-matched-ok/sub-165355pp-cell6-try1-donut-reduced1P-matched-ok_ses-20230906T165355_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-165735V1-608-cell1-Inv-OD1/sub-165735V1-608-cell1-Inv-OD1_ses-20230404T165735_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-165811V1-608-cell1-sens-OD1/sub-165811V1-608-cell1-sens-OD1_ses-20230404T165811_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-165226pp-cell6-try1-donut-super/sub-165226pp-cell6-try1-donut-super_ses-20230906T165226_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-163526voltron1-608-cell4-sensitivity-OD0-5/sub-163526voltron1-608-cell4-sensitivity-OD0-5_ses-20240110T163526_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-165817voltron1549-cell1-sensitivity-OD1-5/sub-165817voltron1549-cell1-sensitivity-OD1-5_ses-20230309T165817_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-165914voltron1549-cell1-sensitivity-OD1-04/sub-165914voltron1549-cell1-sensitivity-OD1-04_ses-20230309T165914_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-165913V1-608-cell1-sens-OD0-5/sub-165913V1-608-cell1-sens-OD0-5_ses-20230404T165913_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-170020voltron1549-cell1-inversion-OD1-04/sub-170020voltron1549-cell1-inversion-OD1-04_ses-20230309T170020_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-170114plate2-cell1-constant-pulses-OD1-AOTF1/sub-170114plate2-cell1-constant-pulses-OD1-AOTF1_ses-20221221T170114_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-170214V1-608-cell1-inv-OD0-5/sub-170214V1-608-cell1-inv-OD0-5_ses-20230404T170214_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-171736mouse2-cell1/sub-171736mouse2-cell1_ses-20231222T171736_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-170250V1-608-cell1-vsteps-OD0-5/sub-170250V1-608-cell1-vsteps-OD0-5_ses-20230404T170250_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-172005pp-cell8-long2p/sub-172005pp-cell8-long2p_ses-20230906T172005_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-172157plate2-cell2-sensitivity-vs-I-OD0-05/sub-172157plate2-cell2-sensitivity-vs-I-OD0-05_ses-20230307T172157_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-170318voltron1549-cell1-sensitivity-OD0-54/sub-170318voltron1549-cell1-sensitivity-OD0-54_ses-20230309T170318_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-171449pp-cell8-try2-more488/sub-171449pp-cell8-try2-more488_ses-20230906T171449_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-172406voltron1549-cell2-inversion-OD1-5/sub-172406voltron1549-cell2-inversion-OD1-5_ses-20230309T172406_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-172531voltron1549-cell2-sensitivity-OD1-04/sub-172531voltron1549-cell2-sensitivity-OD1-04_ses-20230309T172531_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-172448voltron1549-cell2-inversion-OD1-04/sub-172448voltron1549-cell2-inversion-OD1-04_ses-20230309T172448_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-172612plate2-cell2-find-inversion2-OD0-5/sub-172612plate2-cell2-find-inversion2-OD0-5_ses-20230307T172612_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-172303voltron1549-cell2-sensitivity-OD1-5/sub-172303voltron1549-cell2-sensitivity-OD1-5_ses-20230309T172303_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-172624voltron1549-cell2-vsteps-OD1-04/sub-172624voltron1549-cell2-vsteps-OD1-04_ses-20230309T172624_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-172636mouse2-cell2-combined/sub-172636mouse2-cell2-combined_ses-20231222T172636_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-172757voltron1549-cell2-sensitivity-OD0-54/sub-172757voltron1549-cell2-sensitivity-OD0-54_ses-20230309T172757_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-174300mouse2-cell4/sub-174300mouse2-cell4_ses-20231222T174300_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-172839voltron1549-cell2-vsteps-OD0-54/sub-172839voltron1549-cell2-vsteps-OD0-54_ses-20230309T172839_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-173700mouse2-cell3/sub-173700mouse2-cell3_ses-20231222T173700_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-174643cell1vsteady/sub-174643cell1vsteady_ses-20230206T174643_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-175633plate2-cell3-sensitivity-vs-I-OD1/sub-175633plate2-cell3-sensitivity-vs-I-OD1_ses-20230307T175633_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-175937plate2-cell3-find-inversion2-OD0-5/sub-175937plate2-cell3-find-inversion2-OD0-5_ses-20230307T175937_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-175758plate2-cell3-sensitivity-vs-I-OD0-5/sub-175758plate2-cell3-sensitivity-vs-I-OD0-5_ses-20230307T175758_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-175514cell1vsteady-slowspiral/sub-175514cell1vsteady-slowspiral_ses-20230206T175514_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-174910cell1vsteady-long/sub-174910cell1vsteady-long_ses-20230206T174910_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-180051plate2-cell3-sensitivity-vs-I-OD0/sub-180051plate2-cell3-sensitivity-vs-I-OD0_ses-20230307T180051_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-181437plate2-cell4-sensitivity-vs-I-OD1/sub-181437plate2-cell4-sensitivity-vs-I-OD1_ses-20230307T181437_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-175151cell1vsteady-long-curve/sub-175151cell1vsteady-long-curve_ses-20230206T175151_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-181730plate2-cell4-find-inversion2-OD0-5/sub-181730plate2-cell4-find-inversion2-OD0-5_ses-20230307T181730_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-181615plate2-cell4-sensitivity-vs-I-OD0-5/sub-181615plate2-cell4-sensitivity-vs-I-OD0-5_ses-20230307T181615_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-181847plate2-cell4-sensitivity-vs-I-OD0/sub-181847plate2-cell4-sensitivity-vs-I-OD0_ses-20230307T181847_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-181943voltron2608-cell1-voltage-steps/sub-181943voltron2608-cell1-voltage-steps_ses-20230316T181943_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-224309session2-v608cell1-servo-off/sub-224309session2-v608cell1-servo-off_ses-20230316T224309_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-223647session2-v608cell1/sub-223647session2-v608cell1_ses-20230316T223647_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-232508session2-v608cell2-servo-off/sub-232508session2-v608cell2-servo-off_ses-20230316T232508_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-102939Plate1-Cell1/sub-102939Plate1-Cell1_ses-20240923T102939_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-105914Plate1-Cell1/sub-105914Plate1-Cell1_ses-20240924T105914_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-111752Plate2-Cell1/sub-111752Plate2-Cell1_ses-20240923T111752_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-113317Plate2-Cell2/sub-113317Plate2-Cell2_ses-20240923T113317_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-113509Plate1-Cell2/sub-113509Plate1-Cell2_ses-20240924T113509_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-120309Plate1-Cell3/sub-120309Plate1-Cell3_ses-20240924T120309_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-120457Plate1-Cell3-0-15-0-3/sub-120457Plate1-Cell3-0-15-0-3_ses-20240924T120457_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-131751Plate2-Cell1-0-1-0-25/sub-131751Plate2-Cell1-0-1-0-25_ses-20240924T131751_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-131344Plate2-Cell1/sub-131344Plate2-Cell1_ses-20240922T131344_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-132023Plate2-Cell1-0-15-0-3/sub-132023Plate2-Cell1-0-15-0-3_ses-20240924T132023_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-131123Plate2-Cell1-2high-intensity/sub-131123Plate2-Cell1-2high-intensity_ses-20240920T131123_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-131911Plate2-Cell1-0-1-0-25/sub-131911Plate2-Cell1-0-1-0-25_ses-20240924T131911_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-133439Plate2-Cell2-0-1-0-25/sub-133439Plate2-Cell2-0-1-0-25_ses-20240924T133439_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-132609Plate2-Cell2/sub-132609Plate2-Cell2_ses-20240920T132609_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-134510mouse1-cell1-2Psteps-more2p/sub-134510mouse1-cell1-2Psteps-more2p_ses-20240730T134510_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-133252Plate2-Cell2-0-1-0-25/sub-133252Plate2-Cell2-0-1-0-25_ses-20240924T133252_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-134437Plate2-Cell2/sub-134437Plate2-Cell2_ses-20240922T134437_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-141431Plate3-Cell1/sub-141431Plate3-Cell1_ses-20240922T141431_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-140519mouse1-cell2-2P-steps-great/sub-140519mouse1-cell2-2P-steps-great_ses-20240730T140519_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-143245Plate3-Cell2/sub-143245Plate3-Cell2_ses-20240922T143245_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-142834mouse1-cell4-2p-steps-brighter-amazing/sub-142834mouse1-cell4-2p-steps-brighter-amazing_ses-20240730T142834_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-144115Plate3-Cell1-0-1-0-25/sub-144115Plate3-Cell1-0-1-0-25_ses-20240924T144115_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-144218Plate3-Cell1-0-1-0-25/sub-144218Plate3-Cell1-0-1-0-25_ses-20240924T144218_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-144412Plate3-Cell1-0-2-0-5/sub-144412Plate3-Cell1-0-2-0-5_ses-20240924T144412_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-145751mouse1-cell5-2psteps-good/sub-145751mouse1-cell5-2psteps-good_ses-20240730T145751_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-153251Plate4-Cell1-0-1-0-25/sub-153251Plate4-Cell1-0-1-0-25_ses-20240924T153251_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-152933mouse2-cell2-2Psteps-great-with-spontaneous/sub-152933mouse2-cell2-2Psteps-great-with-spontaneous_ses-20240730T152933_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-153123Plate4-Cell1-0-1-0-25/sub-153123Plate4-Cell1-0-1-0-25_ses-20240924T153123_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-153330Plate4-Cell1-0-2-0-5/sub-153330Plate4-Cell1-0-2-0-5_ses-20240924T153330_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-154848Plate4-Cell2-0-1-0-25/sub-154848Plate4-Cell2-0-1-0-25_ses-20240924T154848_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-154518Plate3-Cell2/sub-154518Plate3-Cell2_ses-20240920T154518_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-154719Plate4-Cell2-0-1-0-25/sub-154719Plate4-Cell2-0-1-0-25_ses-20240924T154719_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-154926Plate4-Cell2-0-2-0-5/sub-154926Plate4-Cell2-0-2-0-5_ses-20240924T154926_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-160235Plate3-Cell3/sub-160235Plate3-Cell3_ses-20240920T160235_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-160614Plate4-Cell3-0-15-0-3/sub-160614Plate4-Cell3-0-15-0-3_ses-20240924T160614_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-160312Plate4-Cell3-0-1-0-25/sub-160312Plate4-Cell3-0-1-0-25_ses-20240924T160312_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-160754Plate4-Cell3-0-2-0-5/sub-160754Plate4-Cell3-0-2-0-5_ses-20240924T160754_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-163648Plate4-Cell4-0-1-0-25/sub-163648Plate4-Cell4-0-1-0-25_ses-20240924T163648_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-163940Plate4-Cell4-0-2-0-5/sub-163940Plate4-Cell4-0-2-0-5_ses-20240924T163940_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-163818Plate4-Cell4-0-15-0-3/sub-163818Plate4-Cell4-0-15-0-3_ses-20240924T163818_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-164400Plate4-Cell1/sub-164400Plate4-Cell1_ses-20240923T164400_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-165211voltron2-608-dish1-cell1-orangepulses/sub-165211voltron2-608-dish1-cell1-orangepulses_ses-20240703T165211_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-170458Plate5-Cell1-0-1-0-25/sub-170458Plate5-Cell1-0-1-0-25_ses-20240924T170458_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-170751Plate5-Cell1-0-2-0-5/sub-170751Plate5-Cell1-0-2-0-5_ses-20240924T170751_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-170621Plate5-Cell1-0-15-0-3/sub-170621Plate5-Cell1-0-15-0-3_ses-20240924T170621_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-170335Plate4-Cell1/sub-170335Plate4-Cell1_ses-20240920T170335_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-171904Plate4-Cell2/sub-171904Plate4-Cell2_ses-20240923T171904_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-172349Plate5-Cell2-0-2-0-5/sub-172349Plate5-Cell2-0-2-0-5_ses-20240924T172349_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-172059Plate5-Cell2-0-1-0-25/sub-172059Plate5-Cell2-0-1-0-25_ses-20240924T172059_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-172233Plate5-Cell2-0-1-0-25/sub-172233Plate5-Cell2-0-1-0-25_ses-20240924T172233_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-173907Plate5-Cell3-0-15-0-3/sub-173907Plate5-Cell3-0-15-0-3_ses-20240924T173907_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-174231Plate5-Cell3-0-2-0-5/sub-174231Plate5-Cell3-0-2-0-5_ses-20240924T174231_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-174146Plate5-Cell3-0-15-0-3/sub-174146Plate5-Cell3-0-15-0-3_ses-20240924T174146_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-174329Plate5-Cell3-0-2-0-5/sub-174329Plate5-Cell3-0-2-0-5_ses-20240924T174329_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-181430Plate6-Cell1-0-15-0-3/sub-181430Plate6-Cell1-0-15-0-3_ses-20240924T181430_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-181246Plate6-Cell1-0-15-0-3/sub-181246Plate6-Cell1-0-15-0-3_ses-20240924T181246_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-181608Plate6-Cell1-0-2-0-5/sub-181608Plate6-Cell1-0-2-0-5_ses-20240924T181608_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-182959Plate6-Cell2-0-15-0-3/sub-182959Plate6-Cell2-0-15-0-3_ses-20240924T182959_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-182837Plate6-Cell2-0-15-0-3/sub-182837Plate6-Cell2-0-15-0-3_ses-20240924T182837_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-185525Plate6-Cell3-0-1-0-25/sub-185525Plate6-Cell3-0-1-0-25_ses-20240924T185525_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-183039Plate6-Cell2-0-2-0-5/sub-183039Plate6-Cell2-0-2-0-5_ses-20240924T183039_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-185714Plate6-Cell3-0-15-0-3/sub-185714Plate6-Cell3-0-15-0-3_ses-20240924T185714_image.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000988/sub-185840Plate6-Cell3-0-2-0-5/sub-185840Plate6-Cell3-0-2-0-5_ses-20240924T185840_image.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 248)
+Registered 248 of 248 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 000988 (--missing-file-content=stream, -J 8) ===
+2026-12-22 14:38:19,797 [    INFO] Validating 248 files
+2026-12-22 14:38:28,328 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:38:28,831 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:38:29,088 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:38:30,066 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:38:30,077 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:38:30,177 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:38:30,355 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:38:30,978 [    INFO] [1/248] sub-121828cell3-1135nm-find-inversion/sub-121828cell3-1135nm-find-inversion_ses-20230328T121828_image.nwb: 3 issues
+2026-12-22 14:38:31,018 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:38:31,037 [    INFO] [2/248] sub-132231voltron1JF608cell1-inversion2P/sub-132231voltron1JF608cell1-inversion2P_ses-20230316T132231_image.nwb: 3 issues
+2026-12-22 14:38:31,119 [    INFO] [3/248] sub-174329Plate5-Cell3-0-2-0-5/sub-174329Plate5-Cell3-0-2-0-5_ses-20240924T174329_image.nwb: 2 issues
+2026-12-22 14:38:31,295 [    INFO] [4/248] sub-131911Plate2-Cell1-0-1-0-25/sub-131911Plate2-Cell1-0-1-0-25_ses-20240924T131911_image.nwb: 2 issues
+2026-12-22 14:38:31,346 [    INFO] [5/248] sub-123951cell4-1135nm-findinversion/sub-123951cell4-1135nm-findinversion_ses-20230328T123951_image.nwb: 3 issues
+2026-12-22 14:38:31,825 [    INFO] [6/248] sub-104648voltron2-608-cell2-findinversion-OD0-5/sub-104648voltron2-608-cell2-findinversion-OD0-5_ses-20230330T104648_image.nwb: 2 issues
+2026-12-22 14:38:34,184 [    INFO] [7/248] sub-152933mouse2-cell2-2Psteps-great-with-spontaneous/sub-152933mouse2-cell2-2Psteps-great-with-spontaneous_ses-20240730T152933_image.nwb: 2 issues
+2026-12-22 14:38:36,089 [    INFO] [8/248] sub-120739voltron1608-cell1-vsteps-OD0/sub-120739voltron1608-cell1-vsteps-OD0_ses-20230309T120739_image.nwb: 2 issues
+2026-12-22 14:38:36,546 [    INFO] [9/248] sub-121122cell3-1135nm-correctroi/sub-121122cell3-1135nm-correctroi_ses-20230328T121122_image.nwb: 3 issues
+2026-12-22 14:38:37,356 [    INFO] [10/248] sub-172448voltron1549-cell2-inversion-OD1-04/sub-172448voltron1549-cell2-inversion-OD1-04_ses-20230309T172448_image.nwb: 2 issues
+2026-12-22 14:38:37,553 [    INFO] [11/248] sub-115153cell4-jf549-1040nm-Vsteady/sub-115153cell4-jf549-1040nm-Vsteady_ses-20230329T115153_image.nwb: 3 issues
+2026-12-22 14:38:38,095 [    INFO] [12/248] sub-113421cell3-jf549-1040nm-Vsteps/sub-113421cell3-jf549-1040nm-Vsteps_ses-20230329T113421_image.nwb: 3 issues
+2026-12-22 14:38:41,499 [    INFO] [13/248] sub-160754Plate4-Cell3-0-2-0-5/sub-160754Plate4-Cell3-0-2-0-5_ses-20240924T160754_image.nwb: 2 issues
+2026-12-22 14:38:42,194 [    INFO] [14/248] sub-135845cell2-vsteps/sub-135845cell2-vsteps_ses-20231219T135845_image.nwb: 2 issues
+2026-12-22 14:38:42,645 [    INFO] [15/248] sub-122453voltron1608-cell2-find-inversion-OD0-5/sub-122453voltron1608-cell2-find-inversion-OD0-5_ses-20230309T122453_image.nwb: 2 issues
+2026-12-22 14:38:43,731 [    INFO] [16/248] sub-161804voltron1-608-cell4-sensitivity/sub-161804voltron1-608-cell4-sensitivity_ses-20240110T161804_image.nwb: 2 issues
+2026-12-22 14:38:44,067 [    INFO] [17/248] sub-122326voltron1608-cell2-find-inversion-OD1-5/sub-122326voltron1608-cell2-find-inversion-OD1-5_ses-20230309T122326_image.nwb: 2 issues
+2026-12-22 14:38:44,140 [    INFO] [18/248] sub-151516voltron2549-cell1-inversion-OD1-54/sub-151516voltron2549-cell1-inversion-OD1-54_ses-20230309T151516_image.nwb: 2 issues
+2026-12-22 14:38:44,599 [    INFO] [19/248] sub-122642voltron1608-cell2-sensitivity-OD0/sub-122642voltron1608-cell2-sensitivity-OD0_ses-20230309T122642_image.nwb: 2 issues
+2026-12-22 14:38:46,610 [    INFO] [20/248] sub-121639cell3-1135nm-find-inversion/sub-121639cell3-1135nm-find-inversion_ses-20230328T121639_image.nwb: 3 issues
+2026-12-22 14:38:47,336 [    INFO] [21/248] sub-165226pp-cell6-try1-donut-super/sub-165226pp-cell6-try1-donut-super_ses-20230906T165226_image.nwb: 3 issues
+2026-12-22 14:38:49,756 [    INFO] [22/248] sub-232508session2-v608cell2-servo-off/sub-232508session2-v608cell2-servo-off_ses-20230316T232508_image.nwb: 3 issues
+2026-12-22 14:38:50,841 [    INFO] [23/248] sub-152550V1-549-cell1-vsteps-OD0-54/sub-152550V1-549-cell1-vsteps-OD0-54_ses-20230404T152550_image.nwb: 2 issues
+2026-12-22 14:38:55,064 [    INFO] [24/248] sub-152717V1-549-cell1-sens-OD0-54/sub-152717V1-549-cell1-sens-OD0-54_ses-20230404T152717_image.nwb: 2 issues
+2026-12-22 14:38:55,145 [    INFO] [25/248] sub-115244cell4-jf549-1040nm-findinv/sub-115244cell4-jf549-1040nm-findinv_ses-20230329T115244_image.nwb: 3 issues
+2026-12-22 14:38:56,308 [    INFO] [26/248] sub-130644voltron1608-cell4-vsteps-OD0-differentI/sub-130644voltron1608-cell4-vsteps-OD0-differentI_ses-20230309T130644_image.nwb: 2 issues
+2026-12-22 14:38:57,462 [    INFO] [27/248] sub-155831voltron2549-cell3-inversion-OD1-04/sub-155831voltron2549-cell3-inversion-OD1-04_ses-20230309T155831_image.nwb: 2 issues
+2026-12-22 14:38:57,524 [    INFO] [28/248] sub-172406voltron1549-cell2-inversion-OD1-5/sub-172406voltron1549-cell2-inversion-OD1-5_ses-20230309T172406_image.nwb: 2 issues
+2026-12-22 14:38:58,086 [    INFO] [29/248] sub-102939Plate1-Cell1/sub-102939Plate1-Cell1_ses-20240923T102939_image.nwb: 2 issues
+2026-12-22 14:38:59,519 [    INFO] [30/248] sub-152013voltron2549-cell1-vsteps-OD1-04-brighterdim/sub-152013voltron2549-cell1-vsteps-OD1-04-brighterdim_ses-20230309T152013_image.nwb: 2 issues
+2026-12-22 14:39:01,285 [    INFO] [31/248] sub-153530voltron2-s2cell1-1135nm/sub-153530voltron2-s2cell1-1135nm_ses-20230328T153530_image.nwb: 3 issues
+2026-12-22 14:39:01,372 [    INFO] [32/248] sub-113047cell1-1135nm-onmembrane/sub-113047cell1-1135nm-onmembrane_ses-20230328T113047_image.nwb: 3 issues
+2026-12-22 14:39:02,768 [    INFO] [33/248] sub-121106session2-voltron2-JF585-cell2-vsteps-matchingcounts/sub-121106session2-voltron2-JF585-cell2-vsteps-matchingcounts_ses-20230316T121106_image.nwb: 3 issues
+2026-12-22 14:39:06,508 [    INFO] [34/248] sub-170335Plate4-Cell1/sub-170335Plate4-Cell1_ses-20240920T170335_image.nwb: 2 issues
+2026-12-22 14:39:07,937 [    INFO] [35/248] sub-155611V1-549-cell2-inv-OD1-04/sub-155611V1-549-cell2-inv-OD1-04_ses-20230404T155611_image.nwb: 2 issues
+2026-12-22 14:39:09,055 [    INFO] [36/248] sub-150453voltron2549-cell1-inversion-OD1-04/sub-150453voltron2549-cell1-inversion-OD1-04_ses-20230309T150453_image.nwb: 2 issues
+2026-12-22 14:39:09,487 [    INFO] [37/248] sub-160614Plate4-Cell3-0-15-0-3/sub-160614Plate4-Cell3-0-15-0-3_ses-20240924T160614_image.nwb: 2 issues
+2026-12-22 14:39:10,271 [    INFO] [38/248] sub-161028voltron2-s2cell2-vsteady/sub-161028voltron2-s2cell2-vsteady_ses-20230328T161028_image.nwb: 3 issues
+2026-12-22 14:39:12,932 [    INFO] [39/248] sub-111448cell2-jf549-1040nm-Vsteps/sub-111448cell2-jf549-1040nm-Vsteps_ses-20230329T111448_image.nwb: 3 issues
+2026-12-22 14:39:13,100 [    INFO] [40/248] sub-115248cell2-1135nm-Steps/sub-115248cell2-1135nm-Steps_ses-20230328T115248_image.nwb: 3 issues
+2026-12-22 14:39:16,566 [    INFO] [41/248] sub-122847session2-voltron2-JF585-cell2-vsteps-withblue-2P-1150/sub-122847session2-voltron2-JF585-cell2-vsteps-withblue-2P-1150_ses-20230316T122847_image.nwb: 3 issues
+2026-12-22 14:39:16,854 [    INFO] [42/248] sub-142652cell3/sub-142652cell3_ses-20230316T142652_image.nwb: 3 issues
+2026-12-22 14:39:19,781 [    INFO] [43/248] sub-113317Plate2-Cell2/sub-113317Plate2-Cell2_ses-20240923T113317_image.nwb: 2 issues
+2026-12-22 14:39:20,416 [    INFO] [44/248] sub-174231Plate5-Cell3-0-2-0-5/sub-174231Plate5-Cell3-0-2-0-5_ses-20240924T174231_image.nwb: 2 issues
+2026-12-22 14:39:20,555 [    INFO] [45/248] sub-145317cell3-Vsteady-slowscan/sub-145317cell3-Vsteady-slowscan_ses-20230117T145317_image.nwb: 3 issues
+2026-12-22 14:39:20,613 [    INFO] [46/248] sub-181847plate2-cell4-sensitivity-vs-I-OD0/sub-181847plate2-cell4-sensitivity-vs-I-OD0_ses-20230307T181847_image.nwb: 2 issues
+2026-12-22 14:39:20,724 [    INFO] [47/248] sub-155632voltron2549-cell3-sensitivity-OD1-5/sub-155632voltron2549-cell3-sensitivity-OD1-5_ses-20230309T155632_image.nwb: 2 issues
+2026-12-22 14:39:20,825 [    INFO] [48/248] sub-130333voltron1608-cell4-sensitivity-OD0-5/sub-130333voltron1608-cell4-sensitivity-OD0-5_ses-20230309T130333_image.nwb: 2 issues
+2026-12-22 14:39:20,936 [    INFO] [49/248] sub-150616voltron2549-cell1-sensitvity-OD1-04/sub-150616voltron2549-cell1-sensitvity-OD1-04_ses-20230309T150616_image.nwb: 2 issues
+2026-12-22 14:39:22,460 [    INFO] [50/248] sub-152255voltron2549-cell1-vsteps-OD0-08/sub-152255voltron2549-cell1-vsteps-OD0-08_ses-20230309T152255_image.nwb: 2 issues
+2026-12-22 14:39:24,194 [    INFO] [51/248] sub-150812voltron2549-cell1-sensitvity-OD1-5/sub-150812voltron2549-cell1-sensitvity-OD1-5_ses-20230309T150812_image.nwb: 2 issues
+2026-12-22 14:39:26,025 [    INFO] [52/248] sub-124143cell1vsteady1-2Ponly/sub-124143cell1vsteady1-2Ponly_ses-20230117T124143_image.nwb: 3 issues
+2026-12-22 14:39:27,028 [    INFO] [53/248] sub-130211voltron1608-cell4-inversion-OD1/sub-130211voltron1608-cell4-inversion-OD1_ses-20230309T130211_image.nwb: 2 issues
+2026-12-22 14:39:27,126 [    INFO] [54/248] sub-172612plate2-cell2-find-inversion2-OD0-5/sub-172612plate2-cell2-find-inversion2-OD0-5_ses-20230307T172612_image.nwb: 2 issues
+2026-12-22 14:39:27,932 [    INFO] [55/248] sub-133933cell2-bothon/sub-133933cell2-bothon_ses-20230117T133933_image.nwb: 3 issues
+2026-12-22 14:39:28,512 [    INFO] [56/248] sub-140103cell2-yellow-pulses/sub-140103cell2-yellow-pulses_ses-20231219T140103_image.nwb: 2 issues
+2026-12-22 14:39:28,929 [    INFO] [57/248] sub-125532cell1vsteady1-2P-LongEpochs/sub-125532cell1vsteady1-2P-LongEpochs_ses-20230117T125532_image.nwb: 3 issues
+2026-12-22 14:39:31,564 [    INFO] [58/248] sub-162510voltron2-s2cell3-vsteps/sub-162510voltron2-s2cell3-vsteps_ses-20230328T162510_image.nwb: 3 issues
+2026-12-22 14:39:31,891 [    INFO] [59/248] sub-160312Plate4-Cell3-0-1-0-25/sub-160312Plate4-Cell3-0-1-0-25_ses-20240924T160312_image.nwb: 2 issues
+2026-12-22 14:39:32,155 [    INFO] [60/248] sub-172157plate2-cell2-sensitivity-vs-I-OD0-05/sub-172157plate2-cell2-sensitivity-vs-I-OD0-05_ses-20230307T172157_image.nwb: 2 issues
+2026-12-22 14:39:32,922 [    INFO] [61/248] sub-122735voltron1608-cell2-vsteps-OD0/sub-122735voltron1608-cell2-vsteps-OD0_ses-20230309T122735_image.nwb: 2 issues
+2026-12-22 14:39:34,769 [    INFO] [62/248] sub-104828cell1-jf549-1040nm-Vsteps/sub-104828cell1-jf549-1040nm-Vsteps_ses-20230329T104828_image.nwb: 3 issues
+2026-12-22 14:39:35,247 [    INFO] [63/248] sub-175633plate2-cell3-sensitivity-vs-I-OD1/sub-175633plate2-cell3-sensitivity-vs-I-OD1_ses-20230307T175633_image.nwb: 2 issues
+2026-12-22 14:39:35,599 [    INFO] [64/248] sub-180051plate2-cell3-sensitivity-vs-I-OD0/sub-180051plate2-cell3-sensitivity-vs-I-OD0_ses-20230307T180051_image.nwb: 2 issues
+2026-12-22 14:39:37,845 [    INFO] [65/248] sub-120403cell5-jf549-1040nm-Vsteps/sub-120403cell5-jf549-1040nm-Vsteps_ses-20230329T120403_image.nwb: 3 issues
+2026-12-22 14:39:39,722 [    INFO] [66/248] sub-161415cell2-v-steady-slower/sub-161415cell2-v-steady-slower_ses-20230110T161415_image.nwb: 3 issues
+2026-12-22 14:39:41,004 [    INFO] [67/248] sub-173907Plate5-Cell3-0-15-0-3/sub-173907Plate5-Cell3-0-15-0-3_ses-20240924T173907_image.nwb: 2 issues
+2026-12-22 14:39:42,662 [    INFO] [68/248] sub-172005pp-cell8-long2p/sub-172005pp-cell8-long2p_ses-20230906T172005_image.nwb: 3 issues
+2026-12-22 14:39:42,719 [    INFO] [69/248] sub-113823cell3-jf549-1040nm-findinv1poff/sub-113823cell3-jf549-1040nm-findinv1poff_ses-20230329T113823_image.nwb: 3 issues
+2026-12-22 14:39:42,958 [    INFO] [70/248] sub-170214V1-608-cell1-inv-OD0-5/sub-170214V1-608-cell1-inv-OD0-5_ses-20230404T170214_image.nwb: 2 issues
+2026-12-22 14:39:43,214 [    INFO] [71/248] sub-172349Plate5-Cell2-0-2-0-5/sub-172349Plate5-Cell2-0-2-0-5_ses-20240924T172349_image.nwb: 2 issues
+2026-12-22 14:39:45,215 [    INFO] [72/248] sub-170250V1-608-cell1-vsteps-OD0-5/sub-170250V1-608-cell1-vsteps-OD0-5_ses-20230404T170250_image.nwb: 2 issues
+2026-12-22 14:39:45,436 [    INFO] [73/248] sub-154107voltron2549-cell2-inversion-OD1-04/sub-154107voltron2549-cell2-inversion-OD1-04_ses-20230309T154107_image.nwb: 2 issues
+2026-12-22 14:39:45,539 [    INFO] [74/248] sub-174643cell1vsteady/sub-174643cell1vsteady_ses-20230206T174643_image.nwb: 3 issues
+2026-12-22 14:39:48,404 [    INFO] [75/248] sub-171904Plate4-Cell2/sub-171904Plate4-Cell2_ses-20240923T171904_image.nwb: 2 issues
+2026-12-22 14:39:50,442 [    INFO] [76/248] sub-161253voltron2-s2cell2-findinv-hp/sub-161253voltron2-s2cell2-findinv-hp_ses-20230328T161253_image.nwb: 3 issues
+2026-12-22 14:39:50,539 [    INFO] [77/248] sub-123302voltron1608-cell2-vsteps-OD0-closer-Is/sub-123302voltron1608-cell2-vsteps-OD0-closer-Is_ses-20230309T123302_image.nwb: 2 issues
+2026-12-22 14:39:51,177 [    INFO] [78/248] sub-171449pp-cell8-try2-more488/sub-171449pp-cell8-try2-more488_ses-20230906T171449_image.nwb: 3 issues
+2026-12-22 14:39:51,389 [    INFO] [79/248] sub-130522cell1-vsteps-shutter-open/sub-130522cell1-vsteps-shutter-open_ses-20231219T130522_image.nwb: 2 issues
+2026-12-22 14:39:51,760 [    INFO] [80/248] sub-140253cell2-blueonly-no2p/sub-140253cell2-blueonly-no2p_ses-20230117T140253_image.nwb: 3 issues
+2026-12-22 14:39:52,076 [    INFO] [81/248] sub-172303voltron1549-cell2-sensitivity-OD1-5/sub-172303voltron1549-cell2-sensitivity-OD1-5_ses-20230309T172303_image.nwb: 2 issues
+2026-12-22 14:39:54,840 [    INFO] [82/248] sub-163648Plate4-Cell4-0-1-0-25/sub-163648Plate4-Cell4-0-1-0-25_ses-20240924T163648_image.nwb: 2 issues
+2026-12-22 14:39:55,660 [    INFO] [83/248] sub-114435cell2-1135nm/sub-114435cell2-1135nm_ses-20230328T114435_image.nwb: 3 issues
+2026-12-22 14:39:57,457 [    INFO] [84/248] sub-135230cell2-50ms-1P/sub-135230cell2-50ms-1P_ses-20230117T135230_image.nwb: 3 issues
+2026-12-22 14:39:58,322 [    INFO] [85/248] sub-122122session2-voltron2-JF585-cell2-vsteps-withblue/sub-122122session2-voltron2-JF585-cell2-vsteps-withblue_ses-20230316T122122_image.nwb: 3 issues
+2026-12-22 14:40:01,460 [    INFO] [86/248] sub-154719Plate4-Cell2-0-1-0-25/sub-154719Plate4-Cell2-0-1-0-25_ses-20240924T154719_image.nwb: 2 issues
+2026-12-22 14:40:01,643 [    INFO] [87/248] sub-133252Plate2-Cell2-0-1-0-25/sub-133252Plate2-Cell2-0-1-0-25_ses-20240924T133252_image.nwb: 2 issues
+2026-12-22 14:40:01,842 [    INFO] [88/248] sub-182959Plate6-Cell2-0-15-0-3/sub-182959Plate6-Cell2-0-15-0-3_ses-20240924T182959_image.nwb: 2 issues
+2026-12-22 14:40:02,080 [    INFO] [89/248] sub-172531voltron1549-cell2-sensitivity-OD1-04/sub-172531voltron1549-cell2-sensitivity-OD1-04_ses-20230309T172531_image.nwb: 2 issues
+2026-12-22 14:40:02,183 [    INFO] [90/248] sub-153851voltron2549-cell2-sensitivity-OD1-5/sub-153851voltron2549-cell2-sensitivity-OD1-5_ses-20230309T153851_image.nwb: 2 issues
+2026-12-22 14:40:04,025 [    INFO] [91/248] sub-130253voltron1608-cell4-inversion-OD0-5/sub-130253voltron1608-cell4-inversion-OD0-5_ses-20230309T130253_image.nwb: 2 issues
+2026-12-22 14:40:05,324 [    INFO] [92/248] sub-175758plate2-cell3-sensitivity-vs-I-OD0-5/sub-175758plate2-cell3-sensitivity-vs-I-OD0-5_ses-20230307T175758_image.nwb: 2 issues
+2026-12-22 14:40:06,983 [    INFO] [93/248] sub-120624cell5-jf549-1040nm-Vsteps/sub-120624cell5-jf549-1040nm-Vsteps_ses-20230329T120624_image.nwb: 3 issues
+2026-12-22 14:40:07,868 [    INFO] [94/248] sub-105430cell1-jf549-1040nm-Vsteady/sub-105430cell1-jf549-1040nm-Vsteady_ses-20230329T105430_image.nwb: 3 issues
+2026-12-22 14:40:10,277 [    INFO] [95/248] sub-181246Plate6-Cell1-0-15-0-3/sub-181246Plate6-Cell1-0-15-0-3_ses-20240924T181246_image.nwb: 2 issues
+2026-12-22 14:40:10,408 [    INFO] [96/248] sub-181608Plate6-Cell1-0-2-0-5/sub-181608Plate6-Cell1-0-2-0-5_ses-20240924T181608_image.nwb: 2 issues
+2026-12-22 14:40:10,662 [    INFO] [97/248] sub-104505voltron2-608-cell2-vsteps-OD0-5/sub-104505voltron2-608-cell2-vsteps-OD0-5_ses-20230330T104505_image.nwb: 2 issues
+2026-12-22 14:40:10,762 [    INFO] [98/248] sub-104306voltron2-608-cell2-vsteps-OD1/sub-104306voltron2-608-cell2-vsteps-OD1_ses-20230330T104306_image.nwb: 2 issues
+2026-12-22 14:40:10,999 [    INFO] [99/248] sub-165913V1-608-cell1-sens-OD0-5/sub-165913V1-608-cell1-sens-OD0-5_ses-20230404T165913_image.nwb: 2 issues
+2026-12-22 14:40:11,046 [    INFO] [100/248] sub-130435voltron1608-cell4-sensitivity-OD0/sub-130435voltron1608-cell4-sensitivity-OD0_ses-20230309T130435_image.nwb: 2 issues
+2026-12-22 14:40:13,723 [    INFO] [101/248] sub-165355pp-cell6-try1-donut-reduced1P-matched-ok/sub-165355pp-cell6-try1-donut-reduced1P-matched-ok_ses-20230906T165355_image.nwb: 3 issues
+2026-12-22 14:40:13,754 [    INFO] [102/248] sub-140519mouse1-cell2-2P-steps-great/sub-140519mouse1-cell2-2P-steps-great_ses-20240730T140519_image.nwb: 2 issues
+2026-12-22 14:40:13,810 [    INFO] [103/248] sub-120457Plate1-Cell3-0-15-0-3/sub-120457Plate1-Cell3-0-15-0-3_ses-20240924T120457_image.nwb: 2 issues
+2026-12-22 14:40:17,243 [    INFO] [104/248] sub-123658cell1vsteady1-488on-really/sub-123658cell1vsteady1-488on-really_ses-20230117T123658_image.nwb: 3 issues
+2026-12-22 14:40:20,532 [    INFO] [105/248] sub-155843V1-549-cell2-vsteps-OD1-04/sub-155843V1-549-cell2-vsteps-OD1-04_ses-20230404T155843_image.nwb: 2 issues
+2026-12-22 14:40:23,382 [    INFO] [106/248] sub-120802session2-voltron2-JF585-cell2-vsteps/sub-120802session2-voltron2-JF585-cell2-vsteps_ses-20230316T120802_image.nwb: 3 issues
+2026-12-22 14:40:23,526 [    INFO] [107/248] sub-133439Plate2-Cell2-0-1-0-25/sub-133439Plate2-Cell2-0-1-0-25_ses-20240924T133439_image.nwb: 2 issues
+2026-12-22 14:40:23,960 [    INFO] [108/248] sub-123015session2-voltron2-JF585-cell2-vsteps-withblue-2P-1135/sub-123015session2-voltron2-JF585-cell2-vsteps-withblue-2P-1135_ses-20230316T123015_image.nwb: 3 issues
+2026-12-22 14:40:25,991 [    INFO] [109/248] sub-172841plate2-cell2-vsteps-OD0/sub-172841plate2-cell2-vsteps-OD0_ses-20230307T172841_image.nwb: 2 issues
+2026-12-22 14:40:26,303 [    INFO] [110/248] sub-153837pp-cell1-try3-2ms-daqtrigg-more2P/sub-153837pp-cell1-try3-2ms-daqtrigg-more2P_ses-20230906T153837_image.nwb: 3 issues
+2026-12-22 14:40:27,130 [    INFO] [111/248] sub-134510mouse1-cell1-2Psteps-more2p/sub-134510mouse1-cell1-2Psteps-more2p_ses-20240730T134510_image.nwb: 2 issues
+2026-12-22 14:40:27,177 [    INFO] [112/248] sub-175937plate2-cell3-find-inversion2-OD0-5/sub-175937plate2-cell3-find-inversion2-OD0-5_ses-20230307T175937_image.nwb: 2 issues
+2026-12-22 14:40:27,209 [    INFO] [113/248] sub-134546cell2-shorter-1P/sub-134546cell2-shorter-1P_ses-20230117T134546_image.nwb: 3 issues
+2026-12-22 14:40:28,182 [    INFO] [114/248] sub-171736mouse2-cell1/sub-171736mouse2-cell1_ses-20231222T171736_image.nwb: 3 issues
+2026-12-22 14:40:28,566 [    INFO] [115/248] sub-181942plate2-cell4-vsteps-OD0/sub-181942plate2-cell4-vsteps-OD0_ses-20230307T181942_image.nwb: 2 issues
+2026-12-22 14:40:30,283 [    INFO] [116/248] sub-143245Plate3-Cell2/sub-143245Plate3-Cell2_ses-20240922T143245_image.nwb: 2 issues
+2026-12-22 14:40:30,556 [    INFO] [117/248] sub-145751mouse1-cell5-2psteps-good/sub-145751mouse1-cell5-2psteps-good_ses-20240730T145751_image.nwb: 2 issues
+2026-12-22 14:40:31,121 [    INFO] [118/248] sub-165914voltron1549-cell1-sensitivity-OD1-04/sub-165914voltron1549-cell1-sensitivity-OD1-04_ses-20230309T165914_image.nwb: 2 issues
+2026-12-22 14:40:32,121 [    INFO] [119/248] sub-155521V1-549-cell2-sensitivity-OD1-04/sub-155521V1-549-cell2-sensitivity-OD1-04_ses-20230404T155521_image.nwb: 2 issues
+2026-12-22 14:40:39,752 [    INFO] [120/248] sub-121514session2-voltron2-JF585-cell2-vsteps-matchingcounts/sub-121514session2-voltron2-JF585-cell2-vsteps-matchingcounts_ses-20230316T121514_image.nwb: 3 issues
+2026-12-22 14:40:40,809 [    INFO] [121/248] sub-162328voltron1-608-cell4-vsteps/sub-162328voltron1-608-cell4-vsteps_ses-20240110T162328_image.nwb: 2 issues
+2026-12-22 14:40:43,982 [    INFO] [122/248] sub-183039Plate6-Cell2-0-2-0-5/sub-183039Plate6-Cell2-0-2-0-5_ses-20240924T183039_image.nwb: 2 issues
+2026-12-22 14:40:44,236 [    INFO] [123/248] sub-160235Plate3-Cell3/sub-160235Plate3-Cell3_ses-20240920T160235_image.nwb: 2 issues
+2026-12-22 14:40:44,401 [    INFO] [124/248] sub-182837Plate6-Cell2-0-15-0-3/sub-182837Plate6-Cell2-0-15-0-3_ses-20240924T182837_image.nwb: 2 issues
+2026-12-22 14:40:44,983 [    INFO] [125/248] sub-175151cell1vsteady-long-curve/sub-175151cell1vsteady-long-curve_ses-20230206T175151_image.nwb: 3 issues
+2026-12-22 14:40:45,519 [    INFO] [126/248] sub-113740cell3-jf549-1040nm-findinv/sub-113740cell3-jf549-1040nm-findinv_ses-20230329T113740_image.nwb: 3 issues
+2026-12-22 14:40:46,196 [    INFO] [127/248] sub-151806voltron2549-cell1-vsteps-OD1-04/sub-151806voltron2549-cell1-vsteps-OD1-04_ses-20230309T151806_image.nwb: 2 issues
+2026-12-22 14:40:46,237 [    INFO] [128/248] sub-160157voltron2549-cell3-vsteps-OD0-54/sub-160157voltron2549-cell3-vsteps-OD0-54_ses-20230309T160157_image.nwb: 2 issues
+2026-12-22 14:40:47,914 [    INFO] [129/248] sub-123632cell1trial1-vsteady/sub-123632cell1trial1-vsteady_ses-20230116T123632_image.nwb: 3 issues
+2026-12-22 14:40:48,153 [    INFO] [130/248] sub-153123Plate4-Cell1-0-1-0-25/sub-153123Plate4-Cell1-0-1-0-25_ses-20240924T153123_image.nwb: 2 issues
+2026-12-22 14:40:51,084 [    INFO] [131/248] sub-154518Plate3-Cell2/sub-154518Plate3-Cell2_ses-20240920T154518_image.nwb: 2 issues
+2026-12-22 14:40:51,230 [    INFO] [132/248] sub-163940Plate4-Cell4-0-2-0-5/sub-163940Plate4-Cell4-0-2-0-5_ses-20240924T163940_image.nwb: 2 issues
+2026-12-22 14:40:51,455 [    INFO] [133/248] sub-131751Plate2-Cell1-0-1-0-25/sub-131751Plate2-Cell1-0-1-0-25_ses-20240924T131751_image.nwb: 2 issues
+2026-12-22 14:40:51,648 [    INFO] [134/248] sub-170114plate2-cell1-constant-pulses-OD1-AOTF1/sub-170114plate2-cell1-constant-pulses-OD1-AOTF1_ses-20221221T170114_image.nwb: 2 issues
+2026-12-22 14:40:51,737 [    INFO] [135/248] sub-173700mouse2-cell3/sub-173700mouse2-cell3_ses-20231222T173700_image.nwb: 3 issues
+2026-12-22 14:40:54,726 [    INFO] [136/248] sub-105552cell1-jf549-1040nm-findinv/sub-105552cell1-jf549-1040nm-findinv_ses-20230329T105552_image.nwb: 3 issues
+2026-12-22 14:40:55,203 [    INFO] [137/248] sub-150944voltron2549-cell1-sensitvity-OD2/sub-150944voltron2549-cell1-sensitvity-OD2_ses-20230309T150944_image.nwb: 2 issues
+2026-12-22 14:40:55,235 [    INFO] [138/248] sub-172757voltron1549-cell2-sensitivity-OD0-54/sub-172757voltron1549-cell2-sensitivity-OD0-54_ses-20230309T172757_image.nwb: 2 issues
+2026-12-22 14:40:57,993 [    INFO] [139/248] sub-105017voltron2-608-cell2-vsteps-OD0/sub-105017voltron2-608-cell2-vsteps-OD0_ses-20230330T105017_image.nwb: 2 issues
+2026-12-22 14:40:58,158 [    INFO] [140/248] sub-160444V1-549-cell2-vsteps-OD0-54-try2/sub-160444V1-549-cell2-vsteps-OD0-54-try2_ses-20230404T160444_image.nwb: 2 issues
+2026-12-22 14:41:01,403 [    INFO] [141/248] sub-132609Plate2-Cell2/sub-132609Plate2-Cell2_ses-20240920T132609_image.nwb: 2 issues
+2026-12-22 14:41:01,664 [    INFO] [142/248] sub-172059Plate5-Cell2-0-1-0-25/sub-172059Plate5-Cell2-0-1-0-25_ses-20240924T172059_image.nwb: 2 issues
+2026-12-22 14:41:01,703 [    INFO] [143/248] sub-131123Plate2-Cell1-2high-intensity/sub-131123Plate2-Cell1-2high-intensity_ses-20240920T131123_image.nwb: 2 issues
+2026-12-22 14:41:01,845 [    INFO] [144/248] sub-153330Plate4-Cell1-0-2-0-5/sub-153330Plate4-Cell1-0-2-0-5_ses-20240924T153330_image.nwb: 2 issues
+2026-12-22 14:41:02,510 [    INFO] [145/248] sub-165811V1-608-cell1-sens-OD1/sub-165811V1-608-cell1-sens-OD1_ses-20230404T165811_image.nwb: 2 issues
+2026-12-22 14:41:05,679 [    INFO] [146/248] sub-114953cell2-1135nm-Vsteady/sub-114953cell2-1135nm-Vsteady_ses-20230328T114953_image.nwb: 3 issues
+2026-12-22 14:41:06,428 [    INFO] [147/248] sub-162645voltron2-s2cell3-vsteady/sub-162645voltron2-s2cell3-vsteady_ses-20230328T162645_image.nwb: 3 issues
+2026-12-22 14:41:08,685 [    INFO] [148/248] sub-121348cell3-1135nm-vsteady/sub-121348cell3-1135nm-vsteady_ses-20230328T121348_image.nwb: 3 issues
+2026-12-22 14:41:09,767 [    INFO] [149/248] sub-120056voltron1608-cell1-sensitivity-vs-I-OD0-5/sub-120056voltron1608-cell1-sensitivity-vs-I-OD0-5_ses-20230309T120056_image.nwb: 2 issues
+2026-12-22 14:41:09,779 [    INFO] [150/248] sub-144412Plate3-Cell1-0-2-0-5/sub-144412Plate3-Cell1-0-2-0-5_ses-20240924T144412_image.nwb: 2 issues
+2026-12-22 14:41:11,972 [    INFO] [151/248] sub-223647session2-v608cell1/sub-223647session2-v608cell1_ses-20230316T223647_image.nwb: 3 issues
+2026-12-22 14:41:12,684 [    INFO] [152/248] sub-160839voltron2-s2cell2-1135nm/sub-160839voltron2-s2cell2-1135nm_ses-20230328T160839_image.nwb: 3 issues
+2026-12-22 14:41:14,221 [    INFO] [153/248] sub-161711cell2-v-steady-slower-correct/sub-161711cell2-v-steady-slower-correct_ses-20230110T161711_image.nwb: 3 issues
+2026-12-22 14:41:14,937 [    INFO] [154/248] sub-164400Plate4-Cell1/sub-164400Plate4-Cell1_ses-20240923T164400_image.nwb: 2 issues
+2026-12-22 14:41:16,006 [    INFO] [155/248] sub-111953cell1-1135nm/sub-111953cell1-1135nm_ses-20230328T111953_image.nwb: 3 issues
+2026-12-22 14:41:17,072 [    INFO] [156/248] sub-163000voltron2-s2cell3-vsteps-bright/sub-163000voltron2-s2cell3-vsteps-bright_ses-20230328T163000_image.nwb: 3 issues
+2026-12-22 14:41:18,041 [    INFO] [157/248] sub-155959voltron2549-cell3-inversion-OD1-04/sub-155959voltron2549-cell3-inversion-OD1-04_ses-20230309T155959_image.nwb: 2 issues
+2026-12-22 14:41:18,936 [    INFO] [158/248] sub-123755cell1vsteady1-488on-really-low2p/sub-123755cell1vsteady1-488on-really-low2p_ses-20230117T123755_image.nwb: 3 issues
+2026-12-22 14:41:19,020 [    INFO] [159/248] sub-185525Plate6-Cell3-0-1-0-25/sub-185525Plate6-Cell3-0-1-0-25_ses-20240924T185525_image.nwb: 2 issues
+2026-12-22 14:41:19,168 [    INFO] [160/248] sub-145002cell3-Vsteadysinglelap/sub-145002cell3-Vsteadysinglelap_ses-20230117T145002_image.nwb: 3 issues
+2026-12-22 14:41:19,909 [    INFO] [161/248] sub-170621Plate5-Cell1-0-15-0-3/sub-170621Plate5-Cell1-0-15-0-3_ses-20240924T170621_image.nwb: 2 issues
+2026-12-22 14:41:20,119 [    INFO] [162/248] sub-120309Plate1-Cell3/sub-120309Plate1-Cell3_ses-20240924T120309_image.nwb: 2 issues
+2026-12-22 14:41:22,275 [    INFO] [163/248] sub-123614cell1vsteady1-488on(forgot-to-turn-on-laser-Just-594)/sub-123614cell1vsteady1-488on(forgot-to-turn-on-laser-Just-594)_ses-20230117T123614_image.nwb: 3 issues
+2026-12-22 14:41:24,397 [    INFO] [164/248] sub-165735V1-608-cell1-Inv-OD1/sub-165735V1-608-cell1-Inv-OD1_ses-20230404T165735_image.nwb: 2 issues
+2026-12-22 14:41:24,920 [    INFO] [165/248] sub-120905cell5-jf549-1040nm-Vsteps/sub-120905cell5-jf549-1040nm-Vsteps_ses-20230329T120905_image.nwb: 3 issues
+2026-12-22 14:41:24,921 [    INFO] [166/248] sub-122929cell1vsteady1-594-full/sub-122929cell1vsteady1-594-full_ses-20230117T122929_image.nwb: 3 issues
+2026-12-22 14:41:25,254 [    INFO] [167/248] sub-181730plate2-cell4-find-inversion2-OD0-5/sub-181730plate2-cell4-find-inversion2-OD0-5_ses-20230307T181730_image.nwb: 2 issues
+2026-12-22 14:41:25,957 [    INFO] [168/248] sub-115851voltron1608-cell1-sensitivity-vs-I-OD1/sub-115851voltron1608-cell1-sensitivity-vs-I-OD1_ses-20230309T115851_image.nwb: 2 issues
+2026-12-22 14:41:27,741 [    INFO] [169/248] sub-114955cell4-jf549-1040nm-Vsteps/sub-114955cell4-jf549-1040nm-Vsteps_ses-20230329T114955_image.nwb: 3 issues
+2026-12-22 14:41:28,093 [    INFO] [170/248] sub-144115Plate3-Cell1-0-1-0-25/sub-144115Plate3-Cell1-0-1-0-25_ses-20240924T144115_image.nwb: 2 issues
+2026-12-22 14:41:28,145 [    INFO] [171/248] sub-113509Plate1-Cell2/sub-113509Plate1-Cell2_ses-20240924T113509_image.nwb: 2 issues
+2026-12-22 14:41:28,749 [    INFO] [172/248] sub-160106voltron2549-cell3-sensitivity-OD0-54/sub-160106voltron2549-cell3-sensitivity-OD0-54_ses-20230309T160106_image.nwb: 2 issues
+2026-12-22 14:41:31,081 [    INFO] [173/248] sub-132023Plate2-Cell1-0-15-0-3/sub-132023Plate2-Cell1-0-15-0-3_ses-20240924T132023_image.nwb: 2 issues
+2026-12-22 14:41:31,125 [    INFO] [174/248] sub-105914Plate1-Cell1/sub-105914Plate1-Cell1_ses-20240924T105914_image.nwb: 2 issues
+2026-12-22 14:41:31,295 [    INFO] [175/248] sub-163818Plate4-Cell4-0-15-0-3/sub-163818Plate4-Cell4-0-15-0-3_ses-20240924T163818_image.nwb: 2 issues
+2026-12-22 14:41:31,358 [    INFO] [176/248] sub-120310voltron1608-cell1-find-inversion2-OD0-5/sub-120310voltron1608-cell1-find-inversion2-OD0-5_ses-20230309T120310_image.nwb: 2 issues
+2026-12-22 14:41:32,807 [    INFO] [177/248] sub-155347V1-549-cell2-inversion-OD1-5/sub-155347V1-549-cell2-inversion-OD1-5_ses-20230404T155347_image.nwb: 2 issues
+2026-12-22 14:41:32,861 [    INFO] [178/248] sub-180144plate2-cell3-vsteps-OD0/sub-180144plate2-cell3-vsteps-OD0_ses-20230307T180144_image.nwb: 2 issues
+2026-12-22 14:41:33,363 [    INFO] [179/248] sub-140026cell2-blueonly/sub-140026cell2-blueonly_ses-20230117T140026_image.nwb: 3 issues
+2026-12-22 14:41:34,392 [    INFO] [180/248] sub-142834mouse1-cell4-2p-steps-brighter-amazing/sub-142834mouse1-cell4-2p-steps-brighter-amazing_ses-20240730T142834_image.nwb: 2 issues
+2026-12-22 14:41:36,094 [    INFO] [181/248] sub-185840Plate6-Cell3-0-2-0-5/sub-185840Plate6-Cell3-0-2-0-5_ses-20240924T185840_image.nwb: 2 issues
+2026-12-22 14:41:36,128 [    INFO] [182/248] sub-131344Plate2-Cell1/sub-131344Plate2-Cell1_ses-20240922T131344_image.nwb: 2 issues
+2026-12-22 14:41:36,755 [    INFO] [183/248] sub-122552voltron1608-cell2-sensitivity-OD0-5/sub-122552voltron1608-cell2-sensitivity-OD0-5_ses-20230309T122552_image.nwb: 2 issues
+2026-12-22 14:41:37,651 [    INFO] [184/248] sub-124035cell1vsteady1-488on-really-high2p/sub-124035cell1vsteady1-488on-really-high2p_ses-20230117T124035_image.nwb: 3 issues
+2026-12-22 14:41:37,767 [    INFO] [185/248] sub-170318voltron1549-cell1-sensitivity-OD0-54/sub-170318voltron1549-cell1-sensitivity-OD0-54_ses-20230309T170318_image.nwb: 2 issues
+2026-12-22 14:41:38,990 [    INFO] [186/248] sub-151331V1-cell2-vsteps/sub-151331V1-cell2-vsteps_ses-20231219T151331_image.nwb: 2 issues
+2026-12-22 14:41:39,087 [    INFO] [187/248] sub-130314cell1vsteady1-2P-LongEpochs-halfbluehalforange/sub-130314cell1vsteady1-2P-LongEpochs-halfbluehalforange_ses-20230117T130314_image.nwb: 3 issues
+2026-12-22 14:41:39,142 [    INFO] [188/248] sub-141919voltron1-cell1-vsteps/sub-141919voltron1-cell1-vsteps_ses-20230328T141919_image.nwb: 3 issues
+2026-12-22 14:41:42,060 [    INFO] [189/248] sub-172233Plate5-Cell2-0-1-0-25/sub-172233Plate5-Cell2-0-1-0-25_ses-20240924T172233_image.nwb: 2 issues
+2026-12-22 14:41:42,286 [    INFO] [190/248] sub-141431Plate3-Cell1/sub-141431Plate3-Cell1_ses-20240922T141431_image.nwb: 2 issues
+2026-12-22 14:41:42,997 [    INFO] [191/248] sub-155430V1-549-cell2-sensitivity-OD1-5/sub-155430V1-549-cell2-sensitivity-OD1-5_ses-20230404T155430_image.nwb: 2 issues
+2026-12-22 14:41:44,036 [    INFO] [192/248] sub-114847cell2-1135nm-findinversion/sub-114847cell2-1135nm-findinversion_ses-20230328T114847_image.nwb: 3 issues
+2026-12-22 14:41:44,496 [    INFO] [193/248] sub-172839voltron1549-cell2-vsteps-OD0-54/sub-172839voltron1549-cell2-vsteps-OD0-54_ses-20230309T172839_image.nwb: 2 issues
+2026-12-22 14:41:45,047 [    INFO] [194/248] sub-111752Plate2-Cell1/sub-111752Plate2-Cell1_ses-20240923T111752_image.nwb: 2 issues
+2026-12-22 14:41:49,153 [    INFO] [195/248] sub-123649cell4-1135nm/sub-123649cell4-1135nm_ses-20230328T123649_image.nwb: 3 issues
+2026-12-22 14:41:52,839 [    INFO] [196/248] sub-181943voltron2608-cell1-voltage-steps/sub-181943voltron2608-cell1-voltage-steps_ses-20230316T181943_image.nwb: 3 issues
+2026-12-22 14:41:54,245 [    INFO] [197/248] sub-160014V1-549-cell2-vsteps-OD0-54/sub-160014V1-549-cell2-vsteps-OD0-54_ses-20230404T160014_image.nwb: 2 issues
+2026-12-22 14:41:55,754 [    INFO] [198/248] sub-122718session2-voltron2-JF585-cell2-vsteps-withblue-2P-1120/sub-122718session2-voltron2-JF585-cell2-vsteps-withblue-2P-1120_ses-20230316T122718_image.nwb: 3 issues
+2026-12-22 14:41:57,621 [    INFO] [199/248] sub-165211voltron2-608-dish1-cell1-orangepulses/sub-165211voltron2-608-dish1-cell1-orangepulses_ses-20240703T165211_image.nwb: 2 issues
+2026-12-22 14:41:57,694 [    INFO] [200/248] sub-174146Plate5-Cell3-0-15-0-3/sub-174146Plate5-Cell3-0-15-0-3_ses-20240924T174146_image.nwb: 2 issues
+2026-12-22 14:41:57,701 [    INFO] [201/248] sub-181437plate2-cell4-sensitivity-vs-I-OD1/sub-181437plate2-cell4-sensitivity-vs-I-OD1_ses-20230307T181437_image.nwb: 2 issues
+2026-12-22 14:41:58,136 [    INFO] [202/248] sub-170751Plate5-Cell1-0-2-0-5/sub-170751Plate5-Cell1-0-2-0-5_ses-20240924T170751_image.nwb: 2 issues
+2026-12-22 14:41:58,224 [    INFO] [203/248] sub-165817voltron1549-cell1-sensitivity-OD1-5/sub-165817voltron1549-cell1-sensitivity-OD1-5_ses-20230309T165817_image.nwb: 2 issues
+2026-12-22 14:42:00,041 [    INFO] [204/248] sub-172636mouse2-cell2-combined/sub-172636mouse2-cell2-combined_ses-20231222T172636_image.nwb: 3 issues
+2026-12-22 14:42:01,180 [    INFO] [205/248] sub-130107voltron1608-cell4-sensitivity-OD1/sub-130107voltron1608-cell4-sensitivity-OD1_ses-20230309T130107_image.nwb: 2 issues
+2026-12-22 14:42:03,505 [    INFO] [206/248] sub-160154cell2vsteady/sub-160154cell2vsteady_ses-20230110T160154_image.nwb: 3 issues
+2026-12-22 14:42:05,385 [    INFO] [207/248] sub-175514cell1vsteady-slowspiral/sub-175514cell1vsteady-slowspiral_ses-20230206T175514_image.nwb: 3 issues
+2026-12-22 14:42:05,622 [    INFO] [208/248] sub-115157cell2-1135nm-Vsteady-reallaststeps/sub-115157cell2-1135nm-Vsteady-reallaststeps_ses-20230328T115157_image.nwb: 3 issues
+2026-12-22 14:42:08,678 [    INFO] [209/248] sub-170458Plate5-Cell1-0-1-0-25/sub-170458Plate5-Cell1-0-1-0-25_ses-20240924T170458_image.nwb: 2 issues
+2026-12-22 14:42:08,916 [    INFO] [210/248] sub-185714Plate6-Cell3-0-15-0-3/sub-185714Plate6-Cell3-0-15-0-3_ses-20240924T185714_image.nwb: 2 issues
+2026-12-22 14:42:09,132 [    INFO] [211/248] sub-154848Plate4-Cell2-0-1-0-25/sub-154848Plate4-Cell2-0-1-0-25_ses-20240924T154848_image.nwb: 2 issues
+2026-12-22 14:42:09,761 [    INFO] [212/248] sub-174300mouse2-cell4/sub-174300mouse2-cell4_ses-20231222T174300_image.nwb: 3 issues
+2026-12-22 14:42:10,231 [    INFO] [213/248] sub-151226voltron2549-cell1-inversion-OD2/sub-151226voltron2549-cell1-inversion-OD2_ses-20230309T151226_image.nwb: 2 issues
+2026-12-22 14:42:10,397 [    INFO] [214/248] sub-161137voltron2-s2cell2-findinv/sub-161137voltron2-s2cell2-findinv_ses-20230328T161137_image.nwb: 3 issues
+2026-12-22 14:42:10,508 [    INFO] [215/248] sub-114710cell2-1135nm-findinversion/sub-114710cell2-1135nm-findinversion_ses-20230328T114710_image.nwb: 3 issues
+2026-12-22 14:42:11,704 [    INFO] [216/248] sub-181430Plate6-Cell1-0-15-0-3/sub-181430Plate6-Cell1-0-15-0-3_ses-20240924T181430_image.nwb: 2 issues
+2026-12-22 14:42:13,430 [    INFO] [217/248] sub-111641cell2-jf549-1040nm-Vsteps-hp2p/sub-111641cell2-jf549-1040nm-Vsteps-hp2p_ses-20230329T111641_image.nwb: 3 issues
+2026-12-22 14:42:17,380 [    INFO] [218/248] sub-154926Plate4-Cell2-0-2-0-5/sub-154926Plate4-Cell2-0-2-0-5_ses-20240924T154926_image.nwb: 2 issues
+2026-12-22 14:42:17,425 [    INFO] [219/248] sub-155731voltron2549-cell3-sensitivity-OD1-04/sub-155731voltron2549-cell3-sensitivity-OD1-04_ses-20230309T155731_image.nwb: 2 issues
+2026-12-22 14:42:17,864 [    INFO] [220/248] sub-120553voltron1608-cell1-sensitivity-vs-I-OD0-readjust-wholcell-sealtestoff/sub-120553voltron1608-cell1-sensitivity-vs-I-OD0-readjust-wholcell-sealtestoff_ses-20230309T120553_image.nwb: 2 issues
+2026-12-22 14:42:18,900 [    INFO] [221/248] sub-161851pp-cell4-try2-2P-brighter-ok/sub-161851pp-cell4-try2-2P-brighter-ok_ses-20230906T161851_image.nwb: 3 issues
+2026-12-22 14:42:19,492 [    INFO] [222/248] sub-143816cell3-vsteps/sub-143816cell3-vsteps_ses-20231219T143816_image.nwb: 2 issues
+2026-12-22 14:42:19,528 [    INFO] [223/248] sub-154654pp-cell2-try1-ok/sub-154654pp-cell2-try1-ok_ses-20230906T154654_image.nwb: 3 issues
+2026-12-22 14:42:22,035 [    INFO] [224/248] sub-144218Plate3-Cell1-0-1-0-25/sub-144218Plate3-Cell1-0-1-0-25_ses-20240924T144218_image.nwb: 2 issues
+2026-12-22 14:42:22,789 [    INFO] [225/248] sub-153924V1-cell3-vsteps/sub-153924V1-cell3-vsteps_ses-20231219T153924_image.nwb: 2 issues
+2026-12-22 14:42:24,813 [    INFO] [226/248] sub-130526voltron1608-cell4-vsteps-OD0/sub-130526voltron1608-cell4-vsteps-OD0_ses-20230309T130526_image.nwb: 2 issues
+2026-12-22 14:42:26,032 [    INFO] [227/248] sub-105110cell1-jf549-1040nm-Vsteps-hp1p/sub-105110cell1-jf549-1040nm-Vsteps-hp1p_ses-20230329T105110_image.nwb: 3 issues
+2026-12-22 14:42:27,642 [    INFO] [228/248] sub-224309session2-v608cell1-servo-off/sub-224309session2-v608cell1-servo-off_ses-20230316T224309_image.nwb: 3 issues
+2026-12-22 14:42:30,711 [    INFO] [229/248] sub-134437Plate2-Cell2/sub-134437Plate2-Cell2_ses-20240922T134437_image.nwb: 2 issues
+2026-12-22 14:42:31,254 [    INFO] [230/248] sub-122059voltron1608-cell2-sensitivity-OD1/sub-122059voltron1608-cell2-sensitivity-OD1_ses-20230309T122059_image.nwb: 2 issues
+2026-12-22 14:42:33,173 [    INFO] [231/248] sub-155206pp-cell2-try1-ramp-2P-ok/sub-155206pp-cell2-try1-ramp-2P-ok_ses-20230906T155206_image.nwb: 3 issues
+2026-12-22 14:42:33,474 [    INFO] [232/248] sub-170020voltron1549-cell1-inversion-OD1-04/sub-170020voltron1549-cell1-inversion-OD1-04_ses-20230309T170020_image.nwb: 2 issues
+2026-12-22 14:42:34,380 [    INFO] [233/248] sub-150329voltron2549-cell1-inversion-OD0-54-correctdichroic/sub-150329voltron2549-cell1-inversion-OD0-54-correctdichroic_ses-20230309T150329_image.nwb: 2 issues
+2026-12-22 14:42:36,504 [    INFO] [234/248] sub-145809voltron1-JF608-cell4-vsteps-run2/sub-145809voltron1-JF608-cell4-vsteps-run2_ses-20230316T145809_image.nwb: 3 issues
+2026-12-22 14:42:38,254 [    INFO] [235/248] sub-140106voltron1JF608cell2-1P/sub-140106voltron1JF608cell2-1P_ses-20230316T140106_image.nwb: 3 issues
+2026-12-22 14:42:39,816 [    INFO] [236/248] sub-153251Plate4-Cell1-0-1-0-25/sub-153251Plate4-Cell1-0-1-0-25_ses-20240924T153251_image.nwb: 2 issues
+2026-12-22 14:42:40,165 [    INFO] [237/248] sub-181615plate2-cell4-sensitivity-vs-I-OD0-5/sub-181615plate2-cell4-sensitivity-vs-I-OD0-5_ses-20230307T181615_image.nwb: 2 issues
+2026-12-22 14:42:40,820 [    INFO] [238/248] sub-115418cell2-1135nm-find-inversion-brighter/sub-115418cell2-1135nm-find-inversion-brighter_ses-20230328T115418_image.nwb: 3 issues
+2026-12-22 14:42:43,159 [    INFO] [239/248] sub-172624voltron1549-cell2-vsteps-OD1-04/sub-172624voltron1549-cell2-vsteps-OD1-04_ses-20230309T172624_image.nwb: 2 issues
+2026-12-22 14:42:43,604 [    INFO] [240/248] sub-123848cell4-1135nm-vsteady/sub-123848cell4-1135nm-vsteady_ses-20230328T123848_image.nwb: 3 issues
+2026-12-22 14:42:46,545 [    INFO] [241/248] sub-174910cell1vsteady-long/sub-174910cell1vsteady-long_ses-20230206T174910_image.nwb: 3 issues
+2026-12-22 14:42:49,061 [    INFO] [242/248] sub-131936voltron1JF608cell1-Vsteps2P-fixedreally/sub-131936voltron1JF608cell1-Vsteps2P-fixedreally_ses-20230316T131936_image.nwb: 3 issues
+2026-12-22 14:42:49,874 [    INFO] [243/248] sub-122217voltron1608-cell2-sensitivity-OD1-5/sub-122217voltron1608-cell2-sensitivity-OD1-5_ses-20230309T122217_image.nwb: 2 issues
+2026-12-22 14:42:50,379 [    INFO] [244/248] sub-154010voltron2549-cell2-sensitivity-OD1-04/sub-154010voltron2549-cell2-sensitivity-OD1-04_ses-20230309T154010_image.nwb: 2 issues
+2026-12-22 14:42:51,384 [    INFO] [245/248] sub-162845voltron2-s2cell3-find-inversion/sub-162845voltron2-s2cell3-find-inversion_ses-20230328T162845_image.nwb: 3 issues
+2026-12-22 14:42:51,530 [    INFO] [246/248] sub-163526voltron1-608-cell4-sensitivity-OD0-5/sub-163526voltron1-608-cell4-sensitivity-OD0-5_ses-20240110T163526_image.nwb: 2 issues
+2026-12-22 14:42:51,568 [    INFO] [247/248] sub-161728pp-cell4-try1-supergood/sub-161728pp-cell4-try1-supergood_ses-20230906T161728_image.nwb: 3 issues
+2026-12-22 14:42:52,213 [    INFO] [248/248] sub-153525pp-cell1-try3-2ms-daqtrigg/sub-153525pp-cell1-try3-2ms-daqtrigg_ses-20230906T153525_image.nwb: 3 issues
+2026-12-22 14:42:53,883 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 838
+By severity:
+  WARNING: 590
+  INFO: 248
+By validator:
+  nwbinspector: 590
+  dandi: 248
+By standard:
+  N/A: 590
+  DANDI-LAYOUT: 248
+2026-12-22 14:42:53,886 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.38.17Z-3771.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-22 14:42:54,688 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.42.54Z-58689.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/000988/000988/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000988/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-22T14:42:59+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 000988 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000988 --output ./derivatives bash './code/run.sh' '.' '000988' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000988/draft/dandiset.yaml?versionId=z3Orp_sqyIC3VwU26GjGqh4iA2UG_pls'
+Log files location: ./logs/duct_
+Wall Clock Time: 285.954 sec
+Memory Peak Usage (RSS): 2.4 GB
+Memory Average Usage (RSS): 2.2 GB
+Virtual Memory Peak Usage (VSZ): 2.2 TB
+Virtual Memory Average Usage (VSZ): 118.6 GB
+Memory Peak Percentage: 13.60%
+Memory Average Percentage: 12.20%
+CPU Peak Usage: 491.50%
+Average CPU Usage: 80.49%
+
